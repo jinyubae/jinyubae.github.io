@@ -6,7 +6,7 @@
     "email": "yujinbae@kaist.ac.kr",
     "url": "https://jinyubae.github.io",
     "advisor": "Prof. Kuk-Jin Yoon (Visual Intelligence Lab)",
-    "summary": "My long-term goal is to build proactive assistive AI for embodied settings such as smart glasses and robotic hands. Toward this end, I focus on multimodal understanding of how humans interact with their surroundings, and I aim to extend this understanding to robot learning as a next step.",
+    "summary": "My research focuses on egocentric human behavior understanding and proactive assistive AI. I aim to build wearable and robotic assistants that anticipate people's actions from egocentric observations and decide how and when to help. In the long term, I want these assistants to help people of different ages and abilities, including people with disabilities, stay independent in everyday physical tasks.",
     "location": {
       "address": "KAIST, 291 Daehak-ro, Yuseong-gu",
       "city": "Daejeon 34141",
@@ -100,17 +100,17 @@
     {
       "name": "Anticipation",
       "icon": "fa-solid fa-forward",
-      "keywords": ["forecasting human motion and action semantics from egocentric video and sparse wearable sensors"]
+      "keywords": ["forecasting human motion in real time from egocentric video and sparse wearable signals within the sensing and computing limits of smart glasses"]
     },
     {
       "name": "Understanding",
       "icon": "fa-solid fa-eye",
-      "keywords": ["efficient egocentric video understanding with multimodal LLMs, guided by human behavior"]
+      "keywords": ["studying how gaze, motion, and object context reveal intent before an action begins"]
     },
     {
-      "name": "Transfer",
-      "icon": "fa-solid fa-hand",
-      "keywords": ["learning dexterous manipulation policies from human video"]
+      "name": "Collaboration",
+      "icon": "fa-solid fa-handshake",
+      "keywords": ["learning from human–human demonstrations to predict the effects of actions on shared objects and plan when and how a robot should help"]
     }
   ],
   "awards": [

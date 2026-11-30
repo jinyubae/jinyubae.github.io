@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented **Ego3DLM** at the [3D Human Understanding](https://sites.google.com/view/3d-humans-eccv2026) and [On-device Embodied World Models (ODEWM)](https://odewm.github.io/) workshops at **ECCV 2026** in Malmö! :sweden:
+Presented **Ego3DLM** at the [3D Humans (Towards Human-centric World Models)](https://sites.google.com/view/3d-humans-eccv2026) and [On-device Embodied World Models (ODEWM)](https://odewm.github.io/) workshops at **ECCV 2026** in Malmö! :sweden:

@@ -27,13 +27,13 @@ latest_posts:
 
 Hi! I am **Yujin Bae**, a second-year M.S. student at **KAIST**, where I am advised by Prof. **Kuk-Jin Yoon** in the [Visual Intelligence Lab](https://vi.kaist.ac.kr/).
 
-My long-term goal is to build **proactive assistive AI** for embodied settings such as **smart glasses and robotic hands**. Toward this end, I focus on multimodal understanding of **how humans interact with their surroundings**, and I aim to extend this understanding to robot learning as a next step.
+My research focuses on **egocentric human behavior understanding** and **proactive assistive AI**. I aim to build wearable and robotic assistants that anticipate people's actions from egocentric observations and decide how and when to help. In the long term, I want these assistants to help people of different ages and abilities, including people with disabilities, stay independent in everyday physical tasks.
 
 Concretely, my interests span:
 
-- **Anticipation** — forecasting human motion and action semantics from egocentric video and sparse wearable sensors
-- **Understanding** — efficient egocentric video understanding with multimodal LLMs, guided by human behavior
-- **Transfer** — learning dexterous manipulation policies from human video
+- **Anticipation** — forecasting human motion in real time from egocentric video and sparse wearable signals within the sensing and computing limits of smart glasses
+- **Understanding** — studying how gaze, motion, and object context reveal intent before an action begins
+- **Collaboration** — learning from human–human demonstrations to predict the effects of actions on shared objects and plan when and how a robot should help
 
 Before joining KAIST, I received my B.S. at **Ewha Womans University** (ranked 1st in major!), and spent a semester as an exchange student at the **University of Vermont**.
 
